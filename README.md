@@ -1,81 +1,49 @@
-# Hi, I'm Sharan Namile 👋
 
-### Data Analytics | Data Science | Artificial Intelligence
+# Hi, I'm Sharan Namile 
 
-I'm a final-year Computer Science Engineering student interested in turning data into useful insights and building practical machine-learning solutions.
+### Aspiring AI Engineer | Generative AI | RAG | LangChain | LangGraph
 
-I enjoy working across the full data workflow — from **data cleaning and exploration** to **SQL analysis, visualization, and machine learning**.
+I'm a Computer Science graduate passionate about building practical AI applications that solve real-world problems. My work focuses on **Generative AI, Retrieval-Augmented Generation (RAG), AI agents, and data-driven applications**.
+
+I enjoy turning concepts into working projects — from building intelligent chatbots and connecting LLMs with external data sources to developing data pipelines and interactive dashboards.
+
+## 🚀 What I'm Working On
+
+- 🤖 Building AI applications using **LangChain, LangGraph, and LLMs**
+- 📚 Developing RAG systems with document retrieval and **Supabase Vector Store**
+- 🏥 Working on an AI-powered hospital patient experience and operations platform
+- 🔄 Integrating AI backends with applications using **FastAPI and REST APIs**
+- 📊 Exploring data analytics and visualization using **SQL, Python, Pandas, and Power BI**
 
 ## 🛠️ Tech Stack
 
-**Languages:** Python, C, SQL
-**Data & Analytics:** Pandas, NumPy, Matplotlib, Power BI, Tableau
-**Machine Learning:** Scikit-learn, TensorFlow, PyTorch, Keras
-**Tools:** Jupyter Notebook, MySQL, Git, GitHub
-**AI:** Generative AI, Hugging Face Transformers
+**Languages:** Python, SQL
 
-## 📊 Featured Project
+**AI & Machine Learning:** Generative AI, RAG, LangChain, LangGraph, LLMs, AI Agents
 
-### Telecom Customer Churn Analytics
+**Backend & APIs:** FastAPI, Flask, REST APIs
 
-An end-to-end data analytics and machine-learning project analyzing **7,043 telecom customers** to understand churn behavior and identify high-risk customer segments.
+**Databases:** PostgreSQL, Supabase, MySQL, FAISS
 
-**What I worked on:**
+**Data Analytics:** Pandas, NumPy, Power BI, Jupyter Notebook
 
-* Cleaned and explored customer data using Python
-* Used SQL to analyze churn across customer segments
-* Identified key churn patterns based on contract, payment method, tenure, and services
-* Built a class-balanced Logistic Regression model
-* Achieved **0.841 ROC-AUC** and **78.3% recall**
-* Prepared model outputs for Power BI-based visualization and business analysis
+**Tools:** Git, GitHub, VS Code
 
-🔗 **Repository:** `telecom-customer-churn-analytics`
+## 📌 Featured Projects
 
-## 🤖 AI / ML Project
+### 🏥 MediAI Hospital Patient Experience & Operations Platform
+An AI-powered healthcare operations application integrating patient data, operational workflows, and role-based access.
 
-### Foggy Image Enhancement & Semantic Segmentation
+### 📚 Advanced RAG Project
+A document-based question-answering system built with LangChain, FastAPI, and Supabase Vector Store.
 
-Built a Vision Transformer-based multi-task deep-learning system capable of performing image dehazing and semantic segmentation on foggy scenes.
+### 📊 Data Analytics & BI Projects
+Data cleaning, SQL analysis, and interactive Power BI dashboards focused on extracting meaningful insights from data.
 
-**Results:**
+## 🎯 My Goal
 
-* **28.6 dB PSNR**
-* **0.887 SSIM**
-* **0.523 mIoU**
-* Interactive Gradio demonstration
+To become a skilled AI Engineer by building reliable, scalable, and practical AI solutions while continuously learning about intelligent systems, data engineering, and modern AI technologies.
 
-## 📈 Currently Building
+## 🤝 Let's Connect
 
-I'm currently focused on strengthening my skills in:
-
-* Data Analytics
-* SQL
-* Statistics
-* Machine Learning
-* Power BI
-* Real-world end-to-end projects
-
-## 🎯 Career Goal
-
-I'm looking to start my career in **Data Analytics / Data Science**, where I can combine analytical thinking, programming, and machine learning to solve real-world problems.
-
-## 📫 Connect With Me
-
-**LinkedIn:** linkedin.com/in/sharannamile
-**Email:** [nsharan1862@gmail.com](mailto:nsharan1862@gmail.com)
-
-
-<!--
-**sharann0000/sharann0000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm always interested in learning, collaborating on AI projects, and exploring opportunities in Generative AI and AI Engineering.
